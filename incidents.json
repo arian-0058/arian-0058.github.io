@@ -435,7 +435,37 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/03-docker-containers/10-ephemeral-port-exhaustion-502.md"
   },
   {
-    "id": "cicd-and-automation-31",
+    "id": "docker-containers-31",
+    "category": "docker-containers",
+    "category_label": "3. Docker Containers",
+    "title": "سناریو ۰۶: قفل شدن سرویس پردازشی و خطای docker exec به دلیل سقف پروسه‌های کنترل‌گروپ (Cgroup PIDs Limit Exhaustion)",
+    "severity": "HIGH",
+    "tags": [
+      "container",
+      "pids",
+      "limit",
+      "cgroup"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/03-docker-containers/11-container-pids-limit-cgroup-exhaustion.md"
+  },
+  {
+    "id": "docker-containers-32",
+    "category": "docker-containers",
+    "category_label": "3. Docker Containers",
+    "title": "خطای 502 Bad Gateway در Nginx پس از دیپلوی مجدد کانتینر (Stale DNS Cache)",
+    "severity": "CRITICAL",
+    "tags": [
+      "nginx",
+      "stale",
+      "dns",
+      "cache"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/03-docker-containers/12-nginx-stale-dns-cache-502.md.md"
+  },
+  {
+    "id": "cicd-and-automation-33",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۱: عدم دسترسی جاب‌های بعدی پایپ‌لاین به فایل‌های جاب‌های قبلی (Artifact Sharing)",
@@ -450,7 +480,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/01-artifact-not-shared-between-jobs.md"
   },
   {
-    "id": "cicd-and-automation-32",
+    "id": "cicd-and-automation-34",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۲: توقف پایپ‌لاین و عدم آپلود گزارش تست در صورت شکست تست (تمرین ۴)",
@@ -465,7 +495,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/02-test-failure-skips-report-upload.md"
   },
   {
-    "id": "cicd-and-automation-33",
+    "id": "cicd-and-automation-35",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۳: نشت فضای دیسک سرور در استقرار مداوم (تمرین ۵: SSH Continuous Deployment)",
@@ -480,7 +510,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/03-cd-disk-leak-repeated-deploy.md"
   },
   {
-    "id": "cicd-and-automation-34",
+    "id": "cicd-and-automation-36",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۴: افزایش غیرعادی زمان بیلد در رانرها و کندی فرآیند تحویل (OPS-402)",
@@ -495,7 +525,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/04-cicd-build-time-caching-ops402.md"
   },
   {
-    "id": "cicd-and-automation-35",
+    "id": "cicd-and-automation-37",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۵: گزارش قطعی بعد از انتشار و عدم امکان بازگشت سریع (OPS-403)",
@@ -510,7 +540,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/05-cicd-rollback-tagging-smoketest-ops403.md"
   },
   {
-    "id": "cicd-and-automation-36",
+    "id": "cicd-and-automation-38",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۶: تکمیل ظرفیت دیسک سرورهای بیلد ناشی از انباشت لایه‌ها (OPS-404)",
@@ -525,7 +555,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/06-cicd-runner-disk-cleanup-ops404.md"
   },
   {
-    "id": "cicd-and-automation-37",
+    "id": "cicd-and-automation-39",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۷: نفوذ ایمیج‌های آسیب‌پذیر به محیط‌های عملیاتی (OPS-405)",
@@ -540,7 +570,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/07-cicd-image-vulnerability-scan-ops405.md"
   },
   {
-    "id": "cicd-and-automation-38",
+    "id": "cicd-and-automation-40",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۸: استقرار کدهای تاییدنشده و بی‌نظمی در پروموشن محیط‌ها (OPS-406)",
@@ -555,7 +585,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/08-cicd-environment-promotion-gate-ops406.md"
   },
   {
-    "id": "cicd-and-automation-39",
+    "id": "cicd-and-automation-41",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۹: اجرای موازی ناهماهنگ و تداخل مایگریشن‌های دیتابیس (OPS-407)",
@@ -570,7 +600,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/09-cicd-migration-concurrency-lock-ops407.md"
   },
   {
-    "id": "cicd-and-automation-40",
+    "id": "cicd-and-automation-42",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۱۰: انتشار بدون قطعی و پیاده‌سازی استراتژی آبی-سبز/قناری (OPS-408)",
@@ -585,7 +615,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/10-cicd-bluegreen-zero-downtime-ops408.md"
   },
   {
-    "id": "cicd-and-automation-41",
+    "id": "cicd-and-automation-43",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۱۱: نشت کلیدها و اسرار محرمانه در لاگ‌ها و ایمیج‌ها (OPS-409)",
@@ -600,7 +630,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/11-cicd-secrets-leak-buildkit-ops409.md"
   },
   {
-    "id": "cicd-and-automation-42",
+    "id": "cicd-and-automation-44",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۱۲: بیلد ناموفق ناشی از خطای نرخ مجاز ریپازیتوری‌ها (Docker Hub Rate Limiting) (OPS-410)",
@@ -615,7 +645,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/12-cicd-dockerhub-rate-limit-mirror-ops410.md"
   },
   {
-    "id": "cicd-and-automation-43",
+    "id": "cicd-and-automation-45",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۱۳: وابستگی سمی و خرابی بیلد به علت عدم قفل‌گذاری پکیج‌ها (Flaky Builds) (OPS-411)",
@@ -630,7 +660,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/13-cicd-flaky-build-lockfile-ops411.md"
   },
   {
-    "id": "cicd-and-automation-44",
+    "id": "cicd-and-automation-46",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "۱۴: فلج شدن رانرها به علت تست‌های یکپارچگی سنگین و ناپایدار (OPS-413)",
@@ -645,7 +675,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/14-cicd-test-isolation-sharding-ops413.md"
   },
   {
-    "id": "cicd-and-automation-45",
+    "id": "cicd-and-automation-47",
     "category": "cicd-and-automation",
     "category_label": "4. Cicd And Automation",
     "title": "سناریوی 15: تصادم نام آرتیفکت‌ها و Race Condition در استراتژی ماتریسی (Matrix Jobs)",
@@ -659,7 +689,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/04-cicd-and-automation/15-cicd-code-artifact.md"
   },
   {
-    "id": "ansible-configuration-management-46",
+    "id": "ansible-configuration-management-48",
     "category": "ansible-configuration-management",
     "category_label": "5. Ansible Configuration Management",
     "title": "سناریو ۰۱: خطای اتصال SSH در مدیریت لوکال Ansible و کشف مفسر پایتون (Inventory & Ad-Hoc Connection)",
@@ -674,7 +704,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/05-ansible-configuration-management/01-ansible-inventory-and-adhoc-connection.md"
   },
   {
-    "id": "ansible-configuration-management-47",
+    "id": "ansible-configuration-management-49",
     "category": "ansible-configuration-management",
     "category_label": "5. Ansible Configuration Management",
     "title": "سناریو ۰۲: انحراف پیکربندی (Configuration Drift) و نقض اصل تکرارپذیری در Playbookها (Idempotence)",
@@ -689,7 +719,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/05-ansible-configuration-management/02-ansible-playbook-idempotence-drift.md"
   },
   {
-    "id": "ansible-configuration-management-48",
+    "id": "ansible-configuration-management-50",
     "category": "ansible-configuration-management",
     "category_label": "5. Ansible Configuration Management",
     "title": "سناریو ۰۳: پیکربندی پویا با Jinja2، تریگر شرطی Handlerها و رفع تداخل پورت Nginx",
@@ -704,7 +734,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/05-ansible-configuration-management/03-ansible-jinja2-template-handler-conflict.md"
   },
   {
-    "id": "ansible-configuration-management-49",
+    "id": "ansible-configuration-management-51",
     "category": "ansible-configuration-management",
     "category_label": "5. Ansible Configuration Management",
     "title": "سناریو ۰۴: ماژولارسازی با Ansible Roles، بهینه‌سازی با Loop و رفع خطای Dry-Run (`--check`)",
@@ -719,7 +749,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/05-ansible-configuration-management/04-ansible-roles-loops-become-privilege.md"
   },
   {
-    "id": "ansible-configuration-management-50",
+    "id": "ansible-configuration-management-52",
     "category": "ansible-configuration-management",
     "category_label": "5. Ansible Configuration Management",
     "title": "سناریو ۰۵: سخت‌سازی امنیتی SSH با `lineinfile` و شکست اعتبارسنجی `sshd -t` به دلیل نبود `/run/sshd`",
@@ -734,7 +764,7 @@
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/05-ansible-configuration-management/05-ansible-ssh-hardening-lineinfile-validation.md"
   },
   {
-    "id": "ansible-configuration-management-51",
+    "id": "ansible-configuration-management-53",
     "category": "ansible-configuration-management",
     "category_label": "5. Ansible Configuration Management",
     "title": "سناریو ۰۶: مدیریت امن اسرار با Ansible Vault، جلوگیری از نشت لاگ (`no_log`) و استقرار کانتینر Docker",
@@ -747,5 +777,63 @@
     ],
     "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/05-ansible-configuration-management/06-ansible-vault-secrets-and-docker-container.md"
+  },
+  {
+    "id": "observability-and-data-layer-54",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۰۱: اختلال در عملیات نوشتن Redis به دلیل پر شدن حافظه و سیاست `noeviction`",
+    "severity": "HIGH",
+    "tags": [
+      "oom",
+      "edis",
+      "noeviction"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/01-oom-edis-noeviction.md"
+  },
+  {
+    "id": "observability-and-data-layer-55",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۰۲: قطعی متریک‌های سرور لینوکسی در Prometheus به دلیل Systemd Drop-In Override",
+    "severity": "HIGH",
+    "tags": [
+      "node",
+      "exporter",
+      "systemd",
+      "drop"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/02-node-exporter-systemd-drop-in-override.md"
+  },
+  {
+    "id": "observability-and-data-layer-56",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۰۳: اختلال در اتصال اپلیکیشن به MariaDB به دلیل اشباع ظرفیت `max_connections`",
+    "severity": "CRITICAL",
+    "tags": [
+      "mariadb",
+      "too",
+      "many",
+      "connections"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/03-mariadb-too-many-connections.md"
+  },
+  {
+    "id": "observability-and-data-layer-57",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۰۴: قطع دسترسی SSH و Ansible به سرور لینوکسی به دلیل مسدودسازی در Fail2ban",
+    "severity": "HIGH",
+    "tags": [
+      "ssh",
+      "ansible",
+      "fail2ban"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/04-ssh-ansible-ip-fail2ban.md"
   }
 ]
