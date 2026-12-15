@@ -835,5 +835,65 @@
     ],
     "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/04-ssh-ansible-ip-fail2ban.md"
+  },
+  {
+    "id": "observability-and-data-layer-58",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو `INC-3104`: توقف بی‌صدای ثبت لاگ‌های جدید در Loki (Promtail Service Discovery)",
+    "severity": "CRITICAL",
+    "tags": [
+      "promtail",
+      "silent",
+      "log",
+      "ingestion"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/05-promtail-silent-log-ingestion-stop.md"
+  },
+  {
+    "id": "observability-and-data-layer-59",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو `INC-3142`: ناپدید شدن بی‌صدای هشدارها در درخت مسیریابی (Alertmanager)",
+    "severity": "CRITICAL",
+    "tags": [
+      "alertmanager",
+      "notification",
+      "blackhole",
+      "routing"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/06-alertmanager-notification-blackhole-routing.md"
+  },
+  {
+    "id": "observability-and-data-layer-60",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو `07` (`INC-3209`): افت کامل نرخ ضربه کش و افزایش فشار روی دیتابیس (Redis + Flask + Prometheus)",
+    "severity": "HIGH",
+    "tags": [
+      "inc",
+      "redis",
+      "maxmemory",
+      "cache"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/07-inc-3209-redis-maxmemory-cache-eviction.md"
+  },
+  {
+    "id": "observability-and-data-layer-61",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو `08` (`INC-3227`): خطای ۴۰۴ سراسری روی اندپوینت‌های API با وجود سلامت سرویس (Nginx + Flask + Host OS)",
+    "severity": "CRITICAL",
+    "tags": [
+      "inc",
+      "nginx",
+      "port",
+      "conflict"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/08-inc-3227-nginx-port-conflict-api-404.md"
   }
 ]
