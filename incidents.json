@@ -895,5 +895,65 @@
     ],
     "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
     "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/08-inc-3227-nginx-port-conflict-api-404.md"
+  },
+  {
+    "id": "observability-and-data-layer-62",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۰۹: قفل شدن جدول دیتابیس (Metadata Lock) و خطای 504 با CPU پایین",
+    "severity": "CRITICAL",
+    "tags": [
+      "mariadb",
+      "metadata",
+      "lock",
+      "timeout"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/09-mariadb-metadata-lock-timeout.md"
+  },
+  {
+    "id": "observability-and-data-layer-63",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۱۰: جهش موجی Latency و خفگی تک‌ترد Redis ناشی از اجرای Lua Script و KEYS",
+    "severity": "HIGH",
+    "tags": [
+      "redis",
+      "lua",
+      "blocking",
+      "latency"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/10-redis-lua-blocking-latency-spike.md"
+  },
+  {
+    "id": "observability-and-data-layer-64",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۱۱: افت شدید سرعت API و Unhealthy شدن کانتینر به دلیل CFS CPU Throttling",
+    "severity": "CRITICAL",
+    "tags": [
+      "container",
+      "cfs",
+      "cpu",
+      "throttling"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/11-container-cfs-cpu-throttling.md"
+  },
+  {
+    "id": "observability-and-data-layer-65",
+    "category": "observability-and-data-layer",
+    "category_label": "6. Observability And Data Layer",
+    "title": "سناریو ۱۲: قفل شدن ورکرهای Gunicorn (Worker Starvation) ناشی از اتصال کند مستقیم در شبکه داخلی",
+    "severity": "CRITICAL",
+    "tags": [
+      "gunicorn",
+      "worker",
+      "starvation",
+      "slowloris"
+    ],
+    "steps": "Problem -> Failure Injection -> Symptoms -> RCA -> Fix -> Lesson Learned",
+    "github_url": "https://github.com/arian-0058/devops-troubleshooting-scenario/blob/main/06-observability-and-data-layer/12-gunicorn-worker-starvation-slowloris.md"
   }
 ]
