@@ -270,40 +270,6 @@ a {
   padding: 1.4rem 1.2rem;
 }
 
-.sidebar-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  border-bottom: var(--rule) solid var(--border);
-  padding-bottom: 10px;
-  margin-bottom: 10px;
-}
-
-.site-title {
-  font-family: var(--font-mono);
-  font-weight: 800;
-  font-size: 22px;
-  letter-spacing: 0.5px;
-  color: var(--text);
-  line-height: 1.15;
-}
-
-.site-title:hover {
-  background: var(--border-strong);
-  color: var(--bg);
-  padding: 0 4px;
-}
-
-.subtitle {
-  margin: 0 0 16px;
-  color: var(--text-muted);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-  line-height: 1.5;
-}
 
 /* باکس پروفایل + اسکی‌آرت تراز شده */
 .profile {
@@ -311,7 +277,7 @@ a {
   border-top: 8px solid var(--border);
   background: var(--surface);
   padding: 10px;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 
 .ascii-box {
@@ -343,32 +309,11 @@ a {
   visibility: hidden;
 }
 
-.profile-status {
-  margin-top: 10px;
-  padding-top: 8px;
-  border-top: 1px solid var(--border-dim);
-  font-size: 10px;
+.open-to-note {
+  margin: 0 0 18px;
+  font-size: 11px;
   color: var(--text-muted);
-  display: flex;
-  align-items: flex-start;
-  gap: 7px;
-  line-height: 1.45;
-}
-
-.status-dot {
-  width: 7px;
-  height: 7px;
-  margin-top: 4px;
-  flex-shrink: 0;
-  background: var(--accent);
-  border: 1px solid var(--border-strong);
-  box-shadow: 0 0 8px var(--accent);
-  animation: pulseDot 2.2s infinite;
-}
-
-@keyframes pulseDot {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.35; }
+  line-height: 1.5;
 }
 
 /* منوی سایدبار (همیشه قابل مشاهده در دسکتاپ و موبایل) */
@@ -466,13 +411,6 @@ a {
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.section-btn::before {
-  content: '///';
-  color: var(--accent);
-  margin-right: 8px;
-  font-size: 10px;
-}
-
 .section-btn-label {
   flex: 1;
 }
@@ -488,10 +426,6 @@ a {
   border-color: var(--border-strong);
   color: var(--bg);
   box-shadow: 0 0 12px rgba(218, 112, 214, 0.25);
-}
-
-.section-btn.is-active::before {
-  color: var(--bg);
 }
 
 /* -------------------------------------------------------------- *
@@ -569,22 +503,6 @@ a {
 }
 
 /* بخش معرفی */
-.terminal-prompt {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 8px;
-  border: 1px solid var(--border-dim);
-  background: var(--surface-alt);
-  font-size: 11px;
-  align-self: flex-start;
-}
-
-.terminal-prompt .host {
-  color: var(--accent);
-  font-weight: 700;
-}
-
 .intro-copy {
   margin: 0;
   font-size: 14px;
@@ -612,54 +530,65 @@ a {
 }
 
 /* -------------------------------------------------------------- *
- * بخش سناریوها در صفحه اصلی (متن ساده + دکمه کوچک بدون متن)
+ * کارت دسترسی سریع در صفحه اصلی (Scenarios / Repos / Skills)
  * -------------------------------------------------------------- */
-.card--scenarios-half {
+.card--index {
   justify-content: space-between;
 }
 
-.scenarios-row {
+.index-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  justify-content: center;
+}
+
+.index-item {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  direction: rtl;
-  margin: auto 0;
-  padding: 12px 10px;
+  padding: 10px 12px;
   border: 1px solid var(--border-dim);
   background: var(--surface);
+  font-family: var(--font-mono);
 }
 
-.scenarios-label {
-  font-family: var(--font-fa);
-  font-size: 16px;
+.index-item-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.index-item-title {
+  font-size: 13px;
   font-weight: 700;
   color: var(--text);
-  margin: 0;
+  line-height: 1.3;
 }
 
-.scenarios-icon-btn {
-  width: 28px;
-  height: 28px;
-  border: 1px solid var(--border);
-  background: var(--surface-alt);
-  color: var(--text);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.index-item-sub {
+  font-size: 10px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+.index-item-arrow {
+  font-size: 13px;
+  color: var(--accent);
   flex-shrink: 0;
 }
 
-.scenarios-icon-btn:hover {
-  background: var(--accent);
+.index-item:hover {
   border-color: var(--accent);
-  color: var(--bg);
-  box-shadow: 0 0 12px rgba(218, 112, 214, 0.5);
+  background: rgba(24, 12, 24, 0.72);
+  box-shadow: 0 0 12px rgba(218, 112, 214, 0.22);
 }
 
-.scenarios-icon-btn svg {
-  width: 13px;
-  height: 13px;
+.index-item:hover .index-item-title {
+  color: var(--accent);
 }
 
 /* -------------------------------------------------------------- *
@@ -689,6 +618,7 @@ a {
   color: var(--accent);
   font-weight: 800;
   letter-spacing: 1.2px;
+  margin-right: 6px;
 }
 
 .lain-tag-cyan {
@@ -982,13 +912,6 @@ a {
   color: var(--text);
 }
 
-.repo-link::before {
-  content: '///';
-  color: var(--accent);
-  margin-right: 8px;
-  font-size: 11px;
-}
-
 .repo-link-title {
   flex: 1;
   overflow-wrap: anywhere;
@@ -1004,7 +927,6 @@ a {
   color: var(--bg);
 }
 
-.repo-link:hover::before,
 .repo-link:hover .repo-link-arrow {
   color: var(--bg);
 }
@@ -1305,7 +1227,7 @@ a {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 12px;
   font-size: 11px;
   color: var(--text-muted);
@@ -1424,10 +1346,6 @@ a {
     text-align: center;
     padding: 7px 6px;
     font-size: 11px;
-  }
-
-  .section-btn::before {
-    display: none;
   }
 
   .content-grid {
